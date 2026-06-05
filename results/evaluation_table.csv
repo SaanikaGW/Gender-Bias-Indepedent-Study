@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1 (macro),CV F1 Mean,CV F1 Std,F1 balanced,F1 underrep,F1 stereo
+TF-IDF + Linear SVM,0.995,0.995,0.995,0.995,0.996,0.0037,0.9925,1.0,0.9925
+TF-IDF + Logistic Regression,0.985,0.9852,0.985,0.9851,0.983,0.0082,0.9924,0.9851,0.9778
+Random Forest (bias features),0.905,0.9148,0.9048,0.9055,0.911,0.0239,0.8906,0.928,0.898
+Linear SVM (bias features),0.775,0.7757,0.7745,0.7711,0.781,0.021,0.7273,0.7368,0.8493
+Logistic Regression (bias features),0.755,0.7602,0.7545,0.7511,0.7909,0.0207,0.7167,0.7287,0.8079
+Gaussian Naive Bayes (bias features),0.715,0.7785,0.7151,0.6965,0.7332,0.0192,0.7,0.5895,0.8
